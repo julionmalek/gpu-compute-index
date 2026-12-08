@@ -27,6 +27,7 @@
     {"date":"2026-12-04","observations_used":29,"outliers_dropped":0,"p25":1.2662,"p75":1.53,"source_dates":{"azure":"2026-12-04"},"sources":{"azure":29},"value":1.3718},
     {"date":"2026-12-05","observations_used":29,"outliers_dropped":0,"p25":1.2662,"p75":1.53,"source_dates":{"azure":"2026-12-05"},"sources":{"azure":29},"value":1.3718},
     {"date":"2026-12-06","observations_used":29,"outliers_dropped":0,"p25":1.2662,"p75":1.53,"source_dates":{"azure":"2026-12-06"},"sources":{"azure":29},"value":1.3718},
-    {"date":"2026-12-07","observations_used":29,"outliers_dropped":0,"p25":1.2662,"p75":1.53,"source_dates":{"azure":"2026-12-07"},"sources":{"azure":29},"value":1.3718}
+    {"date":"2026-12-07","observations_used":29,"outliers_dropped":0,"p25":1.2662,"p75":1.53,"source_dates":{"azure":"2026-12-07"},"sources":{"azure":29},"value":1.3718},
+    {"date":"2026-12-08","observations_used":29,"outliers_dropped":0,"p25":1.2662,"p75":1.53,"source_dates":{"azure":"2026-12-08"},"sources":{"azure":29},"value":1.3718}
   ]
 }

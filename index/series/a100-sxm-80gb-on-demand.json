@@ -765,6 +765,7 @@
     {"date":"2026-12-13","observations_used":35,"outliers_dropped":0,"p25":4.1171,"p75":5.3251,"source_dates":{"aws":"2026-12-11","azure":"2026-12-13"},"sources":{"aws":6,"azure":29},"value":4.7211},
     {"date":"2026-12-14","observations_used":35,"outliers_dropped":0,"p25":4.1171,"p75":5.3251,"source_dates":{"aws":"2026-12-11","azure":"2026-12-13"},"sources":{"aws":6,"azure":29},"value":4.7211},
     {"date":"2026-12-15","observations_used":35,"outliers_dropped":0,"p25":4.1171,"p75":5.3251,"source_dates":{"aws":"2026-12-15","azure":"2026-12-15"},"sources":{"aws":6,"azure":29},"value":4.7211},
-    {"date":"2026-12-16","observations_used":35,"outliers_dropped":0,"p25":4.1171,"p75":5.3251,"source_dates":{"aws":"2026-12-15","azure":"2026-12-16"},"sources":{"aws":6,"azure":29},"value":4.7211}
+    {"date":"2026-12-16","observations_used":35,"outliers_dropped":0,"p25":4.1171,"p75":5.3251,"source_dates":{"aws":"2026-12-15","azure":"2026-12-16"},"sources":{"aws":6,"azure":29},"value":4.7211},
+    {"date":"2026-12-17","observations_used":35,"outliers_dropped":0,"p25":4.1171,"p75":5.3251,"source_dates":{"aws":"2026-12-17","azure":"2026-12-17"},"sources":{"aws":6,"azure":29},"value":4.7211}
   ]
 }

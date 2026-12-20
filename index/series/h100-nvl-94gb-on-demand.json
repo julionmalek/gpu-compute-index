@@ -39,6 +39,7 @@
     {"date":"2026-12-16","observations_used":60,"outliers_dropped":0,"p25":8.376,"p75":9.423,"source_dates":{"azure":"2026-12-16"},"sources":{"azure":60},"value":8.73},
     {"date":"2026-12-17","observations_used":60,"outliers_dropped":0,"p25":8.376,"p75":9.423,"source_dates":{"azure":"2026-12-17"},"sources":{"azure":60},"value":8.73},
     {"date":"2026-12-18","observations_used":60,"outliers_dropped":0,"p25":8.376,"p75":9.423,"source_dates":{"azure":"2026-12-18"},"sources":{"azure":60},"value":8.73},
-    {"date":"2026-12-19","observations_used":60,"outliers_dropped":0,"p25":8.376,"p75":9.423,"source_dates":{"azure":"2026-12-19"},"sources":{"azure":60},"value":8.73}
+    {"date":"2026-12-19","observations_used":60,"outliers_dropped":0,"p25":8.376,"p75":9.423,"source_dates":{"azure":"2026-12-19"},"sources":{"azure":60},"value":8.73},
+    {"date":"2026-12-20","observations_used":60,"outliers_dropped":0,"p25":8.376,"p75":9.423,"source_dates":{"azure":"2026-12-20"},"sources":{"azure":60},"value":8.73}
   ]
 }
